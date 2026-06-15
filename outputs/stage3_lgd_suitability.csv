@@ -1,0 +1,21 @@
+rank,facility_type,village,latitude,longitude,population,suitability_score,demand_score,gap_score,terrain_score,access_score,population_served,nearest_existing_km,nearest_existing_name,elevation_m,local_slope_percent,recommendation
+1,hospital,Mihara (291),31.557611,76.654257,532.0,97.79,99.5,100.0,86.46,100.0,21616.7,62.799,Dr Rajendra Prasad Government Medical College,926.0,5.46,Highly recommended — strong demand and suitable terrain
+2,hospital,Tikri (323),31.559448,76.65824,92.0,97.79,99.59,100.0,86.23,100.0,21637.9,62.666,Dr Rajendra Prasad Government Medical College,913.0,4.67,Highly recommended — strong demand and suitable terrain
+3,hospital,Thandoh (330),31.566868,76.677653,140.0,97.48,99.35,100.0,84.74,100.0,21585.4,62.223,Dr Rajendra Prasad Government Medical College,828.0,4.58,Highly recommended — strong demand and suitable terrain
+4,hospital,Kamli (284),31.570632,76.663319,252.0,97.46,98.97,100.0,85.46,100.0,21501.9,61.536,Dr Rajendra Prasad Government Medical College,869.0,2.58,Highly recommended — strong demand and suitable terrain
+5,hospital,Bauni Dhalyani (320),31.544117,76.681488,387.0,97.39,99.34,100.0,84.16,100.0,21583.4,64.772,Dr Rajendra Prasad Government Medical College,795.0,4.21,Highly recommended — strong demand and suitable terrain
+1,school,Marhana (324),31.551287,76.67484,2375.0,98.7,100.0,100.0,87.02,100.0,17941.4,68.298,Government Senior Secondary School Shimla,856.0,6.42,Highly recommended — strong demand and suitable terrain
+2,school,Bauni Dhalyani (320),31.544117,76.681488,387.0,97.95,98.51,100.0,86.18,100.0,17674.3,67.286,Government Senior Secondary School Shimla,795.0,4.21,Highly recommended — strong demand and suitable terrain
+3,school,Tikri (323),31.559448,76.65824,92.0,97.83,97.9,100.0,87.8,100.0,17564.5,70.042,Government Senior Secondary School Shimla,913.0,4.67,Highly recommended — strong demand and suitable terrain
+4,school,Mihara (291),31.557611,76.654257,532.0,97.67,97.49,100.0,87.98,100.0,17490.3,70.158,Government Senior Secondary School Shimla,926.0,5.46,Highly recommended — strong demand and suitable terrain
+5,school,Ladhyani (294),31.53146,76.66251,915.0,96.64,95.59,100.0,86.24,100.0,17150.0,67.549,Government Senior Secondary School Shimla,799.0,3.5,Highly recommended — strong demand and suitable terrain
+1,veterinary,Mihara (291),31.557611,76.654257,532.0,97.5,99.28,100.0,88.56,100.0,20914.2,70.339,District Veterinary Hospital Shimla,926.0,5.46,Highly recommended — strong demand and suitable terrain
+2,veterinary,Tikri (323),31.559448,76.65824,92.0,97.49,99.42,100.0,88.32,100.0,20943.6,70.225,District Veterinary Hospital Shimla,913.0,4.67,Highly recommended — strong demand and suitable terrain
+3,veterinary,Marhana (324),31.551287,76.67484,2375.0,97.46,100.0,100.0,87.28,100.0,21065.9,68.484,District Veterinary Hospital Shimla,856.0,6.42,Highly recommended — strong demand and suitable terrain
+4,veterinary,Thandoh (330),31.566868,76.677653,140.0,97.07,99.07,100.0,86.76,100.0,20870.7,69.576,District Veterinary Hospital Shimla,828.0,4.58,Highly recommended — strong demand and suitable terrain
+5,veterinary,Kamli (284),31.570632,76.663319,252.0,97.06,98.52,100.0,87.52,100.0,20754.8,70.801,District Veterinary Hospital Shimla,869.0,2.58,Highly recommended — strong demand and suitable terrain
+1,telecom_tower,Marhana (324),31.551287,76.67484,2375.0,89.28,100.0,100.0,64.25,100.0,19887.4,68.655,BSNL Tower Ridge Shimla,856.0,6.42,Highly recommended — strong demand and suitable terrain
+2,telecom_tower,Thandoh (330),31.566868,76.677653,140.0,88.83,98.53,100.0,64.25,100.0,19594.6,69.725,BSNL Tower Ridge Shimla,828.0,4.58,Highly recommended — strong demand and suitable terrain
+3,telecom_tower,Bauni Dhalyani (320),31.544117,76.681488,387.0,88.83,98.51,100.0,64.25,100.0,19590.6,67.645,BSNL Tower Ridge Shimla,795.0,4.21,Highly recommended — strong demand and suitable terrain
+4,telecom_tower,Kamli (284),31.570632,76.663319,252.0,88.57,97.65,100.0,64.25,100.0,19420.6,70.962,BSNL Tower Ridge Shimla,869.0,2.58,Highly recommended — strong demand and suitable terrain
+5,telecom_tower,Pantehra (345),31.561827,76.693327,1533.0,88.53,97.53,100.0,64.25,100.0,19396.7,68.304,BSNL Tower Ridge Shimla,807.0,6.92,Highly recommended — strong demand and suitable terrain

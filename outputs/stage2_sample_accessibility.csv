@@ -1,0 +1,11 @@
+village,village_latitude,village_longitude,facility_type,nearest_facility_name,nearest_facility_latitude,nearest_facility_longitude,straight_line_km,road_distance_km,travel_time_min,elevation_village_m,elevation_facility_m,elevation_gain_m,average_slope_percent,terrain_difficulty,routing_source
+Village A,12.9716,77.5946,hospital,Civil Hospital Shimla,31.1041,77.164,2016.724,2427.713,1794.99,,,,,,osrm
+Village A,12.9716,77.5946,school,Government Senior Secondary School Shimla,31.1055,77.1695,2016.868,2428.808,1797.45,,,,,,osrm
+Village A,12.9716,77.5946,hospital,Civil Hospital Shimla,31.1041,77.164,2016.724,2427.713,1794.99,,,,,,osrm
+Village A,12.9716,77.5946,school,Government Senior Secondary School Shimla,31.1055,77.1695,2016.868,2428.808,1797.45,,,,,,osrm
+Village B,13.0827,80.2707,hospital,Indira Gandhi Medical College,31.1048,77.1734,2028.904,2493.649,1891.93,,,,,,osrm
+Village B,13.0827,80.2707,school,Government Senior Secondary School Shimla,31.1055,77.1695,2029.043,2490.737,1886.24,,,,,,osrm
+Village C,11.0168,76.9558,hospital,Civil Hospital Shimla,31.1041,77.164,2233.709,2677.066,2028.28,,,,,,osrm
+Village C,11.0168,76.9558,school,Government Senior Secondary School Shimla,31.1055,77.1695,2233.87,2678.16,2030.74,,,,,,osrm
+Village D,95.0,77.1025,hospital,Civil Hospital Dharamshala,32.219,76.3234,6980.88,6980.88,,,,,,,haversine_fallback
+Village D,95.0,77.1025,school,Government High School Manali,32.2432,77.1892,6978.237,6978.237,,,,,,,haversine_fallback

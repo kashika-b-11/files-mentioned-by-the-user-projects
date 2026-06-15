@@ -1,0 +1,114 @@
+{
+  "dataset": "work/geovision_stage1/sample_villages.csv",
+  "total_rows": 8,
+  "total_issues": 11,
+  "metadata": {
+    "field_mapping": {
+      "village": "village",
+      "population": "population",
+      "latitude": "latitude",
+      "longitude": "longitude"
+    }
+  },
+  "issue_counts": {
+    "duplicate_record": 2,
+    "duplicate_village": 2,
+    "invalid_geometry": 3,
+    "missing_data": 2,
+    "wrong_coordinate": 2
+  },
+  "severity_counts": {
+    "high": 7,
+    "medium": 4
+  },
+  "issues": [
+    {
+      "row": 5,
+      "issue_type": "missing_data",
+      "severity": "high",
+      "message": "Missing data in column 'population'",
+      "field": "population",
+      "value": ""
+    },
+    {
+      "row": 8,
+      "issue_type": "missing_data",
+      "severity": "high",
+      "message": "Missing data in column 'village'",
+      "field": "village",
+      "value": ""
+    },
+    {
+      "row": 2,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Village A",
+      "field": "village",
+      "value": "Village A"
+    },
+    {
+      "row": 3,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Village A",
+      "field": "village",
+      "value": "Village A"
+    },
+    {
+      "row": 2,
+      "issue_type": "duplicate_record",
+      "severity": "medium",
+      "message": "Fully duplicate record found. Matches row 2.",
+      "field": null,
+      "value": null
+    },
+    {
+      "row": 3,
+      "issue_type": "duplicate_record",
+      "severity": "medium",
+      "message": "Fully duplicate record found. Matches row 2.",
+      "field": null,
+      "value": null
+    },
+    {
+      "row": 6,
+      "issue_type": "wrong_coordinate",
+      "severity": "high",
+      "message": "Latitude must be between -90 and 90.",
+      "field": "latitude",
+      "value": "95.0000"
+    },
+    {
+      "row": 7,
+      "issue_type": "wrong_coordinate",
+      "severity": "high",
+      "message": "Longitude must be a number.",
+      "field": "longitude",
+      "value": "not-a-number"
+    },
+    {
+      "row": 6,
+      "issue_type": "invalid_geometry",
+      "severity": "high",
+      "message": "Geometry point coordinates are outside valid latitude/longitude bounds.",
+      "field": "geometry",
+      "value": "POINT(77.1025 95.0000)"
+    },
+    {
+      "row": 7,
+      "issue_type": "invalid_geometry",
+      "severity": "high",
+      "message": "Geometry must be a valid WKT POINT(longitude latitude).",
+      "field": "geometry",
+      "value": "POINT(not-a-number 10.8505)"
+    },
+    {
+      "row": 9,
+      "issue_type": "invalid_geometry",
+      "severity": "high",
+      "message": "Geometry must be a valid WKT POINT(longitude latitude).",
+      "field": "geometry",
+      "value": "INVALID"
+    }
+  ]
+}

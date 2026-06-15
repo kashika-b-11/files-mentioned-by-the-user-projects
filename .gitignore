@@ -1,0 +1,20 @@
+# Debug and local logs
+*.log
+debug-*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Cached facility downloads (regenerate with --fetch-osm)
+outputs/hp_osm_facilities.geojson

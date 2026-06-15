@@ -1,0 +1,48 @@
+{
+  "dataset": "https://services5.arcgis.com/U8xJBTiAx2RGR2e2/ArcGIS/rest/services/Map1_WFL1/FeatureServer/6",
+  "total_rows": 1,
+  "total_issues": 2,
+  "metadata": {
+    "field_mapping": {
+      "village": "village",
+      "population": "population",
+      "latitude": "latitude",
+      "longitude": "longitude"
+    }
+  },
+  "columns": [
+    "fid",
+    "geometry",
+    "latitude",
+    "longitude",
+    "population",
+    "shape__area",
+    "shape__length",
+    "state_name",
+    "village"
+  ],
+  "issue_counts": {
+    "missing_data": 2
+  },
+  "severity_counts": {
+    "high": 2
+  },
+  "issues": [
+    {
+      "row": 2,
+      "issue_type": "missing_data",
+      "severity": "high",
+      "message": "Missing data in column 'village'",
+      "field": "village",
+      "value": ""
+    },
+    {
+      "row": 2,
+      "issue_type": "missing_data",
+      "severity": "high",
+      "message": "Missing data in column 'population'",
+      "field": "population",
+      "value": ""
+    }
+  ]
+}

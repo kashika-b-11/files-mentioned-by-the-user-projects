@@ -1,0 +1,13 @@
+rank,facility_type,village,latitude,longitude,population,suitability_score,demand_score,gap_score,terrain_score,access_score,population_served,nearest_existing_km,nearest_existing_name,elevation_m,local_slope_percent,recommendation
+1,hospital,Village A,12.9716,77.5946,2000.0,77.5,100.0,100.0,50.0,25.0,2000.0,2016.724,Civil Hospital Shimla,,,"Recommended — good balance of demand, access, and terrain"
+2,hospital,Village B,13.0827,80.2707,1500.0,68.75,75.0,100.0,50.0,25.0,1500.0,2028.904,Indira Gandhi Medical College,,,"Recommended — good balance of demand, access, and terrain"
+3,hospital,Village F,8.5241,76.9366,1100.0,61.75,55.0,100.0,50.0,25.0,1100.0,2510.892,Civil Hospital Shimla,,,Moderate — viable but lower priority than top-ranked sites
+1,school,Village A,12.9716,77.5946,2000.0,80.0,100.0,100.0,50.0,25.0,2000.0,2016.868,Government Senior Secondary School Shimla,,,Highly recommended — strong demand and suitable terrain
+2,school,Village B,13.0827,80.2707,1500.0,68.75,75.0,100.0,50.0,25.0,1500.0,2029.043,Government Senior Secondary School Shimla,,,"Recommended — good balance of demand, access, and terrain"
+3,school,Village F,8.5241,76.9366,1100.0,59.75,55.0,100.0,50.0,25.0,1100.0,2511.053,Government Senior Secondary School Shimla,,,Moderate — viable but lower priority than top-ranked sites
+1,veterinary,Village A,12.9716,77.5946,2000.0,71.25,100.0,100.0,50.0,25.0,2000.0,2016.482,District Veterinary Hospital Shimla,,,"Recommended — good balance of demand, access, and terrain"
+2,veterinary,Village B,13.0827,80.2707,1500.0,63.75,75.0,100.0,50.0,25.0,1500.0,2028.683,District Veterinary Hospital Shimla,,,Moderate — viable but lower priority than top-ranked sites
+3,veterinary,Village F,8.5241,76.9366,1100.0,57.75,55.0,100.0,50.0,25.0,1100.0,2510.663,District Veterinary Hospital Shimla,,,Moderate — viable but lower priority than top-ranked sites
+1,telecom_tower,Village A,12.9716,77.5946,2000.0,73.75,100.0,100.0,50.0,25.0,2000.0,2017.127,BSNL Tower Ridge Shimla,,,"Recommended — good balance of demand, access, and terrain"
+2,telecom_tower,Village B,13.0827,80.2707,1500.0,66.25,75.0,100.0,50.0,25.0,1500.0,2029.181,BSNL Tower Ridge Shimla,,,"Recommended — good balance of demand, access, and terrain"
+3,telecom_tower,Village F,8.5241,76.9366,1100.0,60.25,55.0,100.0,50.0,25.0,1100.0,2511.34,BSNL Tower Ridge Shimla,,,Moderate — viable but lower priority than top-ranked sites

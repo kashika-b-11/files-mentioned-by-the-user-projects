@@ -1,0 +1,209 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "rank": 1,
+        "facility_type": "hospital",
+        "village": "Village A",
+        "suitability_score": 77.5,
+        "recommendation": "Recommended \u2014 good balance of demand, access, and terrain"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5946,
+          12.9716
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "rank": 2,
+        "facility_type": "hospital",
+        "village": "Village B",
+        "suitability_score": 68.75,
+        "recommendation": "Recommended \u2014 good balance of demand, access, and terrain"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707,
+          13.0827
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "rank": 3,
+        "facility_type": "hospital",
+        "village": "Village F",
+        "suitability_score": 61.75,
+        "recommendation": "Moderate \u2014 viable but lower priority than top-ranked sites"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9366,
+          8.5241
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "rank": 1,
+        "facility_type": "school",
+        "village": "Village A",
+        "suitability_score": 80.0,
+        "recommendation": "Highly recommended \u2014 strong demand and suitable terrain"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5946,
+          12.9716
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "rank": 2,
+        "facility_type": "school",
+        "village": "Village B",
+        "suitability_score": 68.75,
+        "recommendation": "Recommended \u2014 good balance of demand, access, and terrain"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707,
+          13.0827
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "rank": 3,
+        "facility_type": "school",
+        "village": "Village F",
+        "suitability_score": 59.75,
+        "recommendation": "Moderate \u2014 viable but lower priority than top-ranked sites"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9366,
+          8.5241
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "rank": 1,
+        "facility_type": "veterinary",
+        "village": "Village A",
+        "suitability_score": 71.25,
+        "recommendation": "Recommended \u2014 good balance of demand, access, and terrain"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5946,
+          12.9716
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "rank": 2,
+        "facility_type": "veterinary",
+        "village": "Village B",
+        "suitability_score": 63.75,
+        "recommendation": "Moderate \u2014 viable but lower priority than top-ranked sites"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707,
+          13.0827
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "rank": 3,
+        "facility_type": "veterinary",
+        "village": "Village F",
+        "suitability_score": 57.75,
+        "recommendation": "Moderate \u2014 viable but lower priority than top-ranked sites"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9366,
+          8.5241
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "rank": 1,
+        "facility_type": "telecom_tower",
+        "village": "Village A",
+        "suitability_score": 73.75,
+        "recommendation": "Recommended \u2014 good balance of demand, access, and terrain"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5946,
+          12.9716
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "rank": 2,
+        "facility_type": "telecom_tower",
+        "village": "Village B",
+        "suitability_score": 66.25,
+        "recommendation": "Recommended \u2014 good balance of demand, access, and terrain"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707,
+          13.0827
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "rank": 3,
+        "facility_type": "telecom_tower",
+        "village": "Village F",
+        "suitability_score": 60.25,
+        "recommendation": "Moderate \u2014 viable but lower priority than top-ranked sites"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9366,
+          8.5241
+        ]
+      }
+    }
+  ]
+}

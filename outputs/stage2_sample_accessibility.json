@@ -1,0 +1,55 @@
+{
+  "module": "accessibility_analysis",
+  "villages_analyzed": 2,
+  "facility_count": 7,
+  "facility_types": [
+    "hospital"
+  ],
+  "summary": {
+    "hospital": {
+      "records": 2,
+      "avg_straight_line_km": 2016.724,
+      "avg_road_distance_km": 2427.713,
+      "avg_travel_time_min": 1794.99,
+      "avg_slope_percent": 0.05
+    }
+  },
+  "records": [
+    {
+      "village": "Village A",
+      "village_latitude": 12.9716,
+      "village_longitude": 77.5946,
+      "facility_type": "hospital",
+      "nearest_facility_name": "Civil Hospital Shimla",
+      "nearest_facility_latitude": 31.1041,
+      "nearest_facility_longitude": 77.164,
+      "straight_line_km": 2016.724,
+      "road_distance_km": 2427.713,
+      "travel_time_min": 1794.99,
+      "elevation_village_m": 910.0,
+      "elevation_facility_m": 2093.0,
+      "elevation_gain_m": 1183.0,
+      "average_slope_percent": 0.05,
+      "terrain_difficulty": "easy",
+      "routing_source": "osrm"
+    },
+    {
+      "village": "Village A",
+      "village_latitude": 12.9716,
+      "village_longitude": 77.5946,
+      "facility_type": "hospital",
+      "nearest_facility_name": "Civil Hospital Shimla",
+      "nearest_facility_latitude": 31.1041,
+      "nearest_facility_longitude": 77.164,
+      "straight_line_km": 2016.724,
+      "road_distance_km": 2427.713,
+      "travel_time_min": 1794.99,
+      "elevation_village_m": 910.0,
+      "elevation_facility_m": 2093.0,
+      "elevation_gain_m": 1183.0,
+      "average_slope_percent": 0.05,
+      "terrain_difficulty": "easy",
+      "routing_source": "osrm"
+    }
+  ]
+}

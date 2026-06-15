@@ -1,0 +1,511 @@
+{
+  "dataset": "C:\\Users\\HP\\Desktop\\LGD Village Database of Himachal Pradesh\\Village_location.xlsx",
+  "total_rows": 21253,
+  "total_issues": 58,
+  "metadata": {
+    "loader": "xlsx",
+    "field_mapping": {
+      "village": "village_na",
+      "population": "total_popu",
+      "latitude": "latitude",
+      "longitude": "longitude"
+    }
+  },
+  "columns": [
+    "block_code",
+    "block_name",
+    "census_201",
+    "district_c",
+    "district_n",
+    "gram_pan_1",
+    "gram_panch",
+    "latitude",
+    "longitude",
+    "no__of_hou",
+    "population",
+    "s_no_",
+    "state_code",
+    "state_name",
+    "sub_dist_1",
+    "sub_distri",
+    "total_popu",
+    "village",
+    "village_ca",
+    "village_co",
+    "village_na",
+    "village_st",
+    "village_ve"
+  ],
+  "issue_counts": {
+    "duplicate_village": 58
+  },
+  "severity_counts": {
+    "medium": 58
+  },
+  "issues": [
+    {
+      "row": 24,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Kot (339)",
+      "field": "village",
+      "value": "Kot (339)"
+    },
+    {
+      "row": 187,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Up Muhal Lakhanpur (210/2)",
+      "field": "village",
+      "value": "Up Muhal Lakhanpur (210/2)"
+    },
+    {
+      "row": 223,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Kot (275)",
+      "field": "village",
+      "value": "Kot (275)"
+    },
+    {
+      "row": 313,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Up Muhal Lakhanpur (210/2)",
+      "field": "village",
+      "value": "Up Muhal Lakhanpur (210/2)"
+    },
+    {
+      "row": 4505,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Dol (445)",
+      "field": "village",
+      "value": "Dol (445)"
+    },
+    {
+      "row": 5500,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Kot (339)",
+      "field": "village",
+      "value": "Kot (339)"
+    },
+    {
+      "row": 6482,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Nari (37)",
+      "field": "village",
+      "value": "Nari (37)"
+    },
+    {
+      "row": 9168,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Dobha",
+      "field": "village",
+      "value": "Dobha"
+    },
+    {
+      "row": 9185,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Up Muhal Mahilee",
+      "field": "village",
+      "value": "Up Muhal Mahilee"
+    },
+    {
+      "row": 9186,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Up Muhal Mahilee",
+      "field": "village",
+      "value": "Up Muhal Mahilee"
+    },
+    {
+      "row": 9315,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Up Muhal Kufri",
+      "field": "village",
+      "value": "Up Muhal Kufri"
+    },
+    {
+      "row": 9415,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Dobha",
+      "field": "village",
+      "value": "Dobha"
+    },
+    {
+      "row": 10287,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Dhar (80)",
+      "field": "village",
+      "value": "Dhar (80)"
+    },
+    {
+      "row": 10439,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Kot (275)",
+      "field": "village",
+      "value": "Kot (275)"
+    },
+    {
+      "row": 11389,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Kot (326)",
+      "field": "village",
+      "value": "Kot (326)"
+    },
+    {
+      "row": 11734,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Sai (52)",
+      "field": "village",
+      "value": "Sai (52)"
+    },
+    {
+      "row": 12327,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Kot (45)",
+      "field": "village",
+      "value": "Kot (45)"
+    },
+    {
+      "row": 12649,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Kot (227)",
+      "field": "village",
+      "value": "Kot (227)"
+    },
+    {
+      "row": 12879,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Dol (445)",
+      "field": "village",
+      "value": "Dol (445)"
+    },
+    {
+      "row": 13530,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Jangal Chaupal",
+      "field": "village",
+      "value": "Jangal Chaupal"
+    },
+    {
+      "row": 13579,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Jangal Chaupal",
+      "field": "village",
+      "value": "Jangal Chaupal"
+    },
+    {
+      "row": 13726,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Jangal Kufta (195)",
+      "field": "village",
+      "value": "Jangal Kufta (195)"
+    },
+    {
+      "row": 14142,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Kot (45)",
+      "field": "village",
+      "value": "Kot (45)"
+    },
+    {
+      "row": 14231,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Dhar (165)",
+      "field": "village",
+      "value": "Dhar (165)"
+    },
+    {
+      "row": 14274,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Kothi (18)",
+      "field": "village",
+      "value": "Kothi (18)"
+    },
+    {
+      "row": 14309,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Up Muhal Kufri",
+      "field": "village",
+      "value": "Up Muhal Kufri"
+    },
+    {
+      "row": 14758,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Dhar (165)",
+      "field": "village",
+      "value": "Dhar (165)"
+    },
+    {
+      "row": 15007,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Dhar (125)",
+      "field": "village",
+      "value": "Dhar (125)"
+    },
+    {
+      "row": 15450,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Sarahan (61)",
+      "field": "village",
+      "value": "Sarahan (61)"
+    },
+    {
+      "row": 15651,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Dhar (80)",
+      "field": "village",
+      "value": "Dhar (80)"
+    },
+    {
+      "row": 15775,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Dpf Ichhaser I",
+      "field": "village",
+      "value": "Dpf Ichhaser I"
+    },
+    {
+      "row": 15846,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Dpf Ichhaser I",
+      "field": "village",
+      "value": "Dpf Ichhaser I"
+    },
+    {
+      "row": 15955,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Khalini",
+      "field": "village",
+      "value": "Khalini"
+    },
+    {
+      "row": 16062,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Ram Nagar",
+      "field": "village",
+      "value": "Ram Nagar"
+    },
+    {
+      "row": 16067,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Bazar Ward Chotta Shimla",
+      "field": "village",
+      "value": "Bazar Ward Chotta Shimla"
+    },
+    {
+      "row": 16069,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Bazar Ward Chotta Shimla",
+      "field": "village",
+      "value": "Bazar Ward Chotta Shimla"
+    },
+    {
+      "row": 16086,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Khalini",
+      "field": "village",
+      "value": "Khalini"
+    },
+    {
+      "row": 16671,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Jangal Kufta (195)",
+      "field": "village",
+      "value": "Jangal Kufta (195)"
+    },
+    {
+      "row": 16713,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Dhar (125)",
+      "field": "village",
+      "value": "Dhar (125)"
+    },
+    {
+      "row": 17011,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Sarahan (61)",
+      "field": "village",
+      "value": "Sarahan (61)"
+    },
+    {
+      "row": 17513,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Shubh Khera (113)",
+      "field": "village",
+      "value": "Shubh Khera (113)"
+    },
+    {
+      "row": 17515,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Shubh Khera (113)",
+      "field": "village",
+      "value": "Shubh Khera (113)"
+    },
+    {
+      "row": 18582,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Kotla (417)",
+      "field": "village",
+      "value": "Kotla (417)"
+    },
+    {
+      "row": 18949,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Kayal Sappar (386)",
+      "field": "village",
+      "value": "Kayal Sappar (386)"
+    },
+    {
+      "row": 19011,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Kayal Sappar (386)",
+      "field": "village",
+      "value": "Kayal Sappar (386)"
+    },
+    {
+      "row": 19164,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Kot (326)",
+      "field": "village",
+      "value": "Kot (326)"
+    },
+    {
+      "row": 19218,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Kotla (417)",
+      "field": "village",
+      "value": "Kotla (417)"
+    },
+    {
+      "row": 19426,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Abhipur (123)",
+      "field": "village",
+      "value": "Abhipur (123)"
+    },
+    {
+      "row": 19439,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Behli (356)",
+      "field": "village",
+      "value": "Behli (356)"
+    },
+    {
+      "row": 19441,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Abhipur (123)",
+      "field": "village",
+      "value": "Abhipur (123)"
+    },
+    {
+      "row": 19554,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Sai (52)",
+      "field": "village",
+      "value": "Sai (52)"
+    },
+    {
+      "row": 19566,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Behli (356)",
+      "field": "village",
+      "value": "Behli (356)"
+    },
+    {
+      "row": 19731,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Kot (227)",
+      "field": "village",
+      "value": "Kot (227)"
+    },
+    {
+      "row": 19984,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Kothi (18)",
+      "field": "village",
+      "value": "Kothi (18)"
+    },
+    {
+      "row": 20487,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Nari (37)",
+      "field": "village",
+      "value": "Nari (37)"
+    },
+    {
+      "row": 20884,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Jorian",
+      "field": "village",
+      "value": "Jorian"
+    },
+    {
+      "row": 20885,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Jorian",
+      "field": "village",
+      "value": "Jorian"
+    },
+    {
+      "row": 21121,
+      "issue_type": "duplicate_village",
+      "severity": "medium",
+      "message": "Duplicate village name found: Ram Nagar",
+      "field": "village",
+      "value": "Ram Nagar"
+    }
+  ]
+}
